@@ -1,0 +1,109 @@
+    body {
+      background-image: url(cake\ img.jpeg);
+      background-size: cover;
+      background-color: #fff8f0;
+
+    }
+    
+    
+    nav {
+      background-color: #e4aa77;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+  
+    .products {
+      display: flex;
+      justify-content: space-around;
+      padding: 20px;
+    }
+    .product {
+      background: white;
+      border: 1px solid #bbafaf;
+      border-radius: 8px;
+      padding: 15px;
+      width: 250px;
+      text-align: center;
+    }
+    .h3{
+      text-align: center;
+    }
+    .section {
+      border-bottom: 1px solid #d4af37;
+      margin-bottom: 25px;
+    }
+    .item {
+      display: flex;
+      justify-content: space-between;
+      margin: 4px 0;
+    }
+    .item span {
+      font-size: 20px;
+    }
+    .price{
+      font-style: italic;
+      font-size: medium;
+      color: #d2691e;
+      
+    }
+    .container{
+    display: flex;
+    background-color: rgb(214, 149, 170);
+      
+    }
+    .form{
+     margin: auto;
+     margin-top: 40px;
+     margin-bottom: 40px;
+     padding-left: 25px;
+     width: 25%;
+     border-radius: 5px;
+     background-color: palevioletred;
+    }
+    .lebel{
+    display: inline;  
+    padding: 10px;
+    margin: 5px;
+    }
+    .input{
+    margin: 5px;
+    padding-left: 30px;
+    border-radius: 10px;
+    width: 60px;
+    border: 1px ridge;
+   }
+    .card{
+    background-color:hwb(9 60% 20%) ;
+    border-radius: 20px;
+    margin: 60px;
+    padding: 20px;
+    }
+    .myimg{
+     display: grid;
+     grid-template-rows: auto auto auto auto;
+     grid-template-columns:auto auto auto auto auto ;
+    }
+    .myimg div{
+     padding: 10px;   
+    }  
+    .myimg div img{
+        border-radius: 10px;
+    }
+    .icon {
+     width: 30px;
+     height: 30px;
+    }
+    footer {
+      background-color: #d2691e;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+    

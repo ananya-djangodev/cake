@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Celebration</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      text-align: center;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      padding: 50px 20px;
+    }
+    h1 {
+      font-size: 3em;
+      color: #fff;
+      text-shadow: 2px 2px #ff6f61;
+    }
+    p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      color: #fff;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 15px 30px;
+      background-color: #ff6f61;
+      color: #fff;
+      font-size: 1.2em;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background-color: #e85c50;
+    }
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      background: #fff;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎉 Celebrate Your Birthday With Us 🎂</h1>
+      <button onclick="changeimage()"><img id="my images" src="b4.jpg"  width="400px" height="400px"></button>
+    <script>
+    
+    let images =["b4.jpg","b5.jpg" ,"b1.jpg", "b6.jpg","b2.jpg" ]
+    let index=0
+    function changeimage(){
+        index++;
+        if (index>=images.length){
+            index=0;
+        }
+        document.getElementById("my images").src=images[index];
+    }
+    </script>
+    <p>Delicious food, joyful vibes, and unforgettable memories await you.</p>
+    <a href="#booking" class="btn">Book Your Celebration</a>
+  </header>
+    <img src="b1.jpg" alt="b1" height="200px" width="200px">
+    <p>4200</p>
+    <img src="b2.jpg" alt="b2" height="200px" width="200px">
+    <p>4500</p>
+    <img src="b3.webp" alt="b3" height="200px" width="200px" >
+    <p>2000</p>
+    <img src="b4.jpg" alt="b4" height="200px" width="200px">
+    <p>2500</p>
+    <img src="b5.jpg" alt="b5" height="200px" width="200px">
+    <p>3000</p>
+    <img src="b6.jpg" alt="b6" height="200px" width="200px">
+    <p>3500</p>
+
+  <section id="booking">
+    <h2>Reserve Your Table</h2>
+    <p>Fill out our booking form or call us to plan your special day.</p>
+     <a href="booking.html" class="btn">Booking</a>
+  
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Your Restaurant Name | Making birthdays magical</p>
+  </footer>
+</body>
+</html>    
+</body>
+</html>

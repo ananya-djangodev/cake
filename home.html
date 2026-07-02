@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cake Shop</title>
+  <link rel="stylesheet" href="hh.js">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="menu1.html">Menu</a>
+    <a href="about.html">About Us</a>
+     <a href="Gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+
+  <section class="products">
+    <div class="product">
+     <button onclick="changeImage1()">
+      <img id="image1" src="pic.png" width="200px" height="200px">
+    </button>
+    <script>
+      let pics1 = ["pic.png","pic1.png","pic2.png","pic3.png"];
+      let idx1 = 0;
+      function changeImage1(){
+        idx1++;
+        if (idx1 >= pics1.length){ idx1 = 0; }
+        document.getElementById("image1").src = pics1[idx1];
+      }
+    </script>
+      <h3>Chocolate Cake</h3>
+      <p>Rich and creamy chocolate delight.</p>
+      <p><strong>₹500</strong></p>
+    </div>
+
+
+    <div class="product">
+     <button onclick="changeImage2()">
+      <img id="image2" src="pic.jpg" width="200px" height="200px">
+    </button>
+    <script>
+      let pics2 = ["pic.jpg","pic1.jpg","pic2.jpg","pic3.jpg"];
+      let idx2 = 0;
+      function changeImage2(){
+        idx2++;
+        if (idx2 >= pics2.length){ idx2 = 0; }
+        document.getElementById("image2").src = pics2[idx2];
+      }
+    </script>
+      <h3>Strawberry Cake</h3>
+      <p>Fresh strawberries with soft sponge.</p>
+      <p><strong>₹600</strong></p>
+    </div>
+
+
+    <div class="product">
+    <button onclick="changeImage3()">
+      <img id="image3" src="ooo.webp" width="200px" height="200px">
+    </button>
+    <script>
+      let pics3 = ["ooo.webp","oip5.webp","oip4.webp","oip1.webp","oip6.webp"];
+      let idx3 = 0;
+      function changeImage3(){
+        idx3++;
+        if (idx3 >= pics3.length){ idx3 = 0; }
+        document.getElementById("image3").src = pics3[idx3];
+      }
+    </script>  
+      <h3>Vanilla Cake</h3>
+      <p>Classic vanilla flavor for all occasions.</p>
+      <p><strong>₹450</strong></p>
+    </div>
+  </section>
+    
+
+  <footer>
+    <p> 2026 Sweet Delight Cake Shop | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
